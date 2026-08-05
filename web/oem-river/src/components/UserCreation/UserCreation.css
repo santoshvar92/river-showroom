@@ -1,0 +1,32 @@
+.user-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  color: black;
+}
+
+.user-card {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  background: white;
+}
+
+.user-card h2 {
+  text-align: center;
+}
+
+.user-card input,
+.user-card select {
+  padding: 10px;
+  font-size: 15px;
+}
+
+.user-card button {
+  padding: 12px;
+  cursor: pointer;
+}
